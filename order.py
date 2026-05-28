@@ -19,6 +19,6 @@ class TicketOrder:
 
         total = 0
         for ticket in self.tickets:
-            total += ticket.price
+            total += ticket.price + 1
 
         return total
