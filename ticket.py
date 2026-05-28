@@ -1,3 +1,5 @@
+# Cinema Ticket System
+
 class InvalidTicketPriceError(Exception):
     pass
 
